@@ -1,0 +1,9 @@
+DATABASE_URL=postgresql://user:password@ep-example-pooler.region.aws.neon.tech/neondb?sslmode=require
+BETTER_AUTH_SECRET=replace-with-at-least-32-chars-random-secret
+BETTER_AUTH_URL=http://localhost:5173
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
+SUPABASE_STORAGE_BUCKET=documents
+GEMINI_API_KEY=your-gemini-api-key
+MAX_DAILY_AI_VERIFICATIONS=20
+MAX_STORAGE_TOTAL_MB=800
